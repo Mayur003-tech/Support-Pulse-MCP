@@ -84,8 +84,8 @@ SupportPulse decouples **tool execution** (FastMCP server) from **reasoning and 
 ```text
 supportpulse-mcp/
 ├── assets/                        # Demo screenshots for README
-│   ├── demo_electronics_order.png
-│   └── demo_manual_review.png
+│   ├── Demo1.png
+│   └── Demo2.png
 ├── data/
 │   ├── refund_policy.md           # Sectioned refund & escalation policy knowledge base
 │   ├── Customer_support_data.csv  # Raw Kaggle Flipkart dataset (gitignored)
